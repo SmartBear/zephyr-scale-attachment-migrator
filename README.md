@@ -3,7 +3,7 @@
 Migrates attachments from Jira issues to test cases in *Zephyr Scale*. The Jira issues where the attachments will be migrated from can be of any type, including Zephyr or Xray test cases.
 
 ## Requirements ##
-* NodeJs 8.x
+* Node.js 22.22.2 or newer (see `.nvmrc`) and npm 12 (`npm install -g npm@12`)
 
 ## How to use ##
 1) Configure the file ``settings.json`` with:
